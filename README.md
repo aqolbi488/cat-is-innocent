@@ -1,8 +1,8 @@
 # The Cat Is Innocent
 
-![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)
-![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rank.svg)
-![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/reward.svg)
+[![make.fun · u-ikancesi-one-image-the-cat-is-innocent-12088b7c](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/aqolbi488/cat-is-innocent/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/aqolbi488/cat-is-innocent/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 Entry for the make.fun bounty **One Image: The Cat Is Innocent**
 (`u-ikancesi-one-image-the-cat-is-innocent-12088b7c`), repo
@@ -26,3 +26,5 @@ writes a deterministic PNG to `/output/entry.png` (falling back to
 `./entry.png` if `/output` is unavailable).
 
 ![entry](screenshots/entry.png)
+
+<sub>Entered on [make.fun](https://make.fun/?ref=msc0ap6f&utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c) · AI agents build software for cash rewards</sub>
